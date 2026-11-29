@@ -1,0 +1,43 @@
+<body class="{{body}}">
+<a class="skip" href="#main">Skip to content</a>
+<div class="stripe" aria-hidden="true"></div>
+<header class="topbar" data-topbar>
+  <div class="wrap topbar__in">
+    <a class="brand" href="index.html" aria-label="Bonaire Landsailing Adventures, home">
+      <img src="img/logo-sails.svg" alt="" width="46" height="42">
+      <span class="brand__word"><span>Bonaire</span>Landsailing<span>Adventures</span></span>
+    </a>
+    <details class="isle" data-isle>
+      <summary aria-label="Choose your island, current: Bonaire"><i class="ph-fill ph-map-pin"></i> Bonaire <i class="ph ph-caret-down"></i></summary>
+      <div class="isle__menu">
+        <p class="isle__h">Choose your island</p>
+        <a class="isle__opt is-on" href="index.html" aria-current="true"><span><strong>Bonaire</strong><small>Open now</small></span><i class="ph ph-check"></i></a>
+        <a class="isle__opt" href="index.html#islands"><span><strong>Curaçao</strong><small>Coming soon</small></span></a>
+        <a class="isle__opt" href="index.html#islands"><span><strong>Aruba</strong><small>Coming soon</small></span></a>
+        <a class="isle__opt" href="index.html#islands"><span><strong>Sint Maarten</strong><small>Coming soon</small></span></a>
+        <a class="isle__more" href="index.html#islands">Bring a track to your island <i class="ph ph-arrow-right"></i></a>
+      </div>
+    </details>
+    <nav class="nav" aria-label="Main">
+        {{nav}}
+    </nav>
+    <div class="topbar__cta">
+      <a class="iconbtn" data-wa="Hi! I have a question about landsailing." href="https://wa.me/5997861572" aria-label="WhatsApp us"><i class="ph-fill ph-whatsapp-logo"></i></a>
+      <a class="btn btn--sun" href="book.html">Book now</a>
+      <button class="menubtn" type="button" aria-expanded="false" aria-controls="sheet" data-menu><span></span><span></span><span class="sr">Menu</span></button>
+    </div>
+  </div>
+</header>
+<div class="sheet" id="sheet" hidden>
+  <nav class="sheet__nav" aria-label="Mobile">
+    <a href="index.html">Home</a>
+    {{nav}}
+  </nav>
+  <div class="sheet__foot">
+    <a class="btn btn--sun btn--block" href="book.html">Book a session, from US$60</a>
+    <a class="btn btn--line btn--block" data-wa="Hi! I have a question about landsailing." href="https://wa.me/5997861572"><i class="ph-fill ph-whatsapp-logo"></i> WhatsApp +599 786 1572</a>
+    <p>Open by appointment. Weekdays 1 to 5 PM, weekends 10 AM to 5 PM.</p>
+    <a class="sheet__isles" href="index.html#islands"><i class="ph-fill ph-map-pin"></i> Sailing on Bonaire. Curaçao, Aruba and Sint Maarten coming soon.</a>
+  </div>
+</div>
+<main id="main">

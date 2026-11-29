@@ -1,0 +1,132 @@
+# Old site image index (landsailingadventures.com)
+
+Crawled 2026-11-26. Originals pulled from /wp-content/uploads (WordPress size suffixes stripped; largest available). Source filename in brackets.
+Format: filename | WxH | what it shows | quality
+
+- award-soti-shaquil-screen.jpg | 1009x593 | award screen "Winner Activities - Shaquil Boezem" [SOTI-winner-shaquil-2023-1.jpg] | usable
+- banner-karts-desaturated.jpg | 4368x1355 | wide desaturated/grey banner of karts on track (site background) [background-1.jpg] | usable (treated)
+- banner-photo-collage.jpg | 1500x500 | banner collage of rider photos + Bloki + sail [Monthly-Photo-Banner-January-03.jpg] | usable (graphic)
+- blogpost-albania-mountains.jpg | 1536x2049 | Albania mountain valley (owners' travel blog) [IMG_0322.jpeg] | usable (off-topic)
+- blogpost-albania-river.jpg | 1536x2049 | clear Albanian river with shadows (travel blog) [IMG_0343.jpeg] | usable (off-topic)
+- blogpost-donna-family-canada.jpg | 1080x810 | Donna with family selfie in Canada (blog) [family-penticton-2023-1.jpg] | usable (off-topic)
+- blogpost-italy-pasta-class.jpg | 1536x2049 | owners at pasta-making class in Italy (blog travel post) [71586865122__2711EE7B-FFF5-4960-B3A9-79F099278A34.jpeg] | usable (off-topic)
+- bonaire-bee-caribe-group.jpg | 1125x1500 | families under pavilion (Bee Caribe games) [image2.jpg] | usable
+- bonaire-catamaran-kid-life-at-8-knots.png | 1000x1000 | boy on Life at 8 Knots catamaran [image5.png] | usable
+- bonaire-cave-entrance-climb.jpg | 843x1500 | family climbing into cave entrance [image6.jpg] | usable
+- bonaire-cliff-jump-slagbaai.jpg | 1488x991 | cliff jumping at rocky point, sea [image3.jpg] | usable
+- bonaire-dushi-mural.jpg | 641x705 | "Dushi Bonaire" street mural [dushibonaire.jpg] | usable
+- bonaire-kids-windsurf-lesson.png | 1065x926 | child windsurf lesson, instructor, turquoise lagoon [image4.png] | usable
+- bonaire-lac-bay-mangroves-aerial.jpg | 1280x696 | aerial of Lac Bay mangroves and reef [TCB-20180201-03-medium.jpg] | usable
+- bonaire-north-coast-beach.jpg | 1400x1050 | Bonaire north-coast pebble beach, turquoise sea, green hills [Bonaire-NorthSide-tour-001.jpg] | usable
+- bonaire-rocky-cove-woman-waving.jpg | 768x1024 | woman waving in rocky sea cove (press article photo) [10.2-peggy1-768x1024-1.jpg] | usable
+- bonaire-watersports-kayak-sup.jpg | 1488x992 | kayaks and SUP at watersport centre [image1.jpg] | usable
+- boy-and-father-red-sails.jpg | 1200x800 | boy and father each sailing, red/white sails, tarmac track, sea [Bonaire_LandsailingAdventures_BoyAndFatherOnBlokarts_lowres.jpg] | usable
+- cobc-blokart-price-table.png | 1001x598 | COBC blokart-for-sale price table (incl. shipping) [Screen-Shot-2023-12-20-at-12.16.42-PM.png] | usable (graphic)
+- combo-cave-snorkel-underwater.jpg | 1266x1104 | two snorkelers underwater in clear cave pool (Caving combo) [ComboTours_post_image01.jpg] | usable
+- couple-red-lime-sails-track.png | 1920x1080 | couple sailing side by side, red + lime sails, helmets [Landsailing_fun_couple.png] | good
+- double-kart-blue-sail-smiling.jpg | 1200x800 | two smiling riders in blokart, blue/lime sail, rocky coast [Copy-of-20240421_155623b.jpg] | usable
+- event-blokart-worlds-2021-postponed-banner.jpg | 850x425 | Blokart Worlds 2021 banner with "Postponed to October 2022" stamp [2021-blokart-worlds-2022.jpg] | poor-lowres
+- event-cobc-2024-poster.png | 823x589 | Caribbean Open Blokart Championships 2024 collage poster [poster-cobc.png] | usable (graphic)
+- event-euros-2023-andrew-racing-crop.jpg | 900x900 | same racing shot, tighter crop [andrew-euros-2023.3.jpg] | usable
+- event-euros-2023-andrew-racing.jpg | 1620x1080 | Andrew racing blue kart lime sail on airfield (Wales) [andrew-euros-2023.1-1.jpg] | usable
+- event-euros-2023-fleet-airfield.jpg | 1767x955 | aerial of long line of race karts on airfield (Wales) [karts-lined-up.jpg] | usable
+- event-euros-2023-fleet-rain.jpg | 1620x1080 | fleet racing in grey rain/mist on airfield [terrible-weather-euros-2023.jpg] | usable
+- event-euros-2023-lennart-racing.jpg | 1620x1080 | Lennart racing on tarmac, lime sail, black gear [lennart-euros-2023.5.jpg] | usable
+- family-group-with-fleet.jpg | 1200x658 | large family group posing with helmets in front of turquoise-sail fleet [Bonaire_LandsailingAdventures_FamilyGroup_01_lowres.jpg] | usable
+- family-multigenerational-group.jpg | 667x465 | multigenerational family with helmets at track [families-multi-gen.jpg] | poor-lowres
+- fleet-lined-up-green-sail-front.jpg | 4647x3098 | fleet of blokarts lined up, green sail in front, vivid blue sky, photographer mark top-right [Landsailing-6-of-34.jpg] | good
+- fleet-lined-up-riders-colourful-sails.jpg | 4111x2318 | riders in karts lined up, orange/green/red/blue sails, white beach track [lined-up18.jpg] | good
+- fleet-parked-colourful-sails.jpg | 1800x1200 | fleet parked in a row, colourful sails, blue sky, start gantry [blokarts_aligned.jpg] | good
+- fleet-row-orange-red-sails.jpg | 1280x856 | long row of karts orange/red sails on white track [bonaire-landsailing-website-002.jpg] | usable
+- four-karts-on-track-sea-spray.jpg | 960x507 | four blokarts on track, waves breaking behind, cacti [52673028_2372700629616958_2920091515147517952_o.jpg] | poor-lowres
+- group-riders-colourful-sails-row.jpg | 1200x800 | row of guests in karts with colourful sails lined up [Copy-of-Copy-of-group-1b.jpg] | usable
+- influencers-two-riders-closeup.jpg | 2590x1838 | two riders close (Belgian influencer visit), overcast, slightly hazy [belgian-bloggers.jpg] | usable
+- kart-orange-sail-green-grass-sea.jpg | 1800x948 | single kart orange sail passing green grass, sea horizon [Featured-Image-Sustainability-001.jpg] | usable (soft)
+- karts-blue-lime-sails-track.jpg | 1200x800 | blue + lime sail karts on track, heavy colour filter [Copy-of-20240414_141040b.jpg] | usable (over-processed)
+- karts-convoy-orange-green-sails-crop.jpg | 960x571 | convoy of karts orange/green sails, rider front (cropped version) [89311294_2712169202336764_6888355243239669760_o-e1594649550755.jpg] | usable
+- karts-convoy-orange-green-sails.jpg | 960x720 | convoy of karts orange/green sails on track, date stamp in corner [89311294_2712169202336764_6888355243239669760_o.jpg] | usable (date stamp)
+- karts-on-tyre-lined-track.jpg | 960x720 | three karts on tyre-lined track, sea behind, date stamp [89653083_2708524999367851_5817998304440483840_o.jpg] | usable (date stamp)
+- kids-group-school-holidays.jpg | 2000x1255 | group of local kids posing in front of colourful fleet [cheeky-kids-school-hols.jpg] | good
+- logo-bla-coloured-350.png | 350x109 | BLA coloured logo 350px (site header) [Logo-BLA-Coloured-350px.png] | poor-lowres (logo)
+- logo-bla-icon-sails.jpg | 512x512 | BLA icon: three sails (green/orange/red) [Icno-BLA-512px.jpg] | usable (logo)
+- logo-bla-white-800.png | 800x248 | BLA logo, white/grey text version (for dark bg), 800px [Logo-BLA-800px.png] | usable (logo)
+- logo-blokart-brand.jpg | 250x150 | blokart brand logo tile [blokart-website.jpg] | poor-lowres
+- logo-blokart-world-championships.jpg | 250x150 | Blokart World Championships logo tile [Blokart-Championship.jpg] | poor-lowres
+- logo-partner-123-car-rental.png | 147x58 | 123 Car Rental logo [base_logo_transparent_background-1.png] | poor-lowres
+- logo-partner-baystation.jpg | 250x150 | BayStation logo tile [baystation-NZ.jpg] | poor-lowres
+- logo-partner-delfins.jpg | 250x150 | Delfins Beach Resort logo tile [DelfinResort-2.jpg] | poor-lowres
+- logo-partner-qvillas.jpg | 250x150 | Q Villas logo tile [qVillasBonaire-1.jpg] | poor-lowres
+- logo-partner-tropical-divers.jpg | 250x150 | Tropical Divers logo tile [TropicalDiver-2.jpg] | poor-lowres
+- logo-partner-unknown-gold.png | 198x100 | small partner logo (gold/black, illegible) [logo.png] | poor-lowres
+- logo-partner-velocity-karts.jpg | 250x150 | Velocity Karts logo tile [velocity.jpg] | poor-lowres
+- logo-press-bonaire-nu.png | 243x114 | Bonaire.nu logo [Screen-Shot-2023-01-18-at-7.32.24-AM.png] | poor-lowres
+- logo-press-caribbean-journal.png | 1432x485 | Caribbean Journal logo [Screen-Shot-2023-01-25-at-11.33.33-AM.png] | usable (logo)
+- logo-press-conde-nast-traveler.png | 262x116 | Condé Nast Traveler logo [Captura-de-pantalla-2025-03-28-a-las-6.29.05_p.-m.png] | poor-lowres
+- logo-press-infobonaire.png | 210x87 | InfoBonaire logo [Screen-Shot-2023-02-21-at-4.27.27-PM.png] | poor-lowres
+- logo-press-insider.png | 202x55 | Insider logo [Screen-Shot-2023-02-14-at-9.24.05-AM.png] | poor-lowres
+- logo-press-lonely-planet.png | 502x118 | Lonely Planet logo [Captura-de-pantalla-2024-12-04-a-las-4.16.22_p.-m.png] | poor-lowres
+- logo-press-reishonger.png | 200x55 | Reishonger logo [Sourcefile-Reishonger-voor-linksboven2.png] | poor-lowres
+- logo-press-resident.png | 313x85 | Resident magazine logo [Screen-Shot-2023-12-11-at-12.48.01-PM.png] | poor-lowres
+- logo-press-success.png | 588x148 | SUCCESS magazine logo [Captura-de-pantalla-2024-09-10-a-las-9.24.50_a.-m.png] | poor-lowres
+- logo-press-the-discoverer.png | 189x62 | The Discoverer logo [Screen-Shot-2023-09-04-at-7.53.07-AM.png] | poor-lowres
+- logo-press-travel-leisure.png | 239x77 | Travel + Leisure logo [Screen-Shot-2023-11-08-at-2.57.46-PM.png] | poor-lowres
+- logo-press-whereverfamily.png | 628x122 | WhereverFamily logo [Captura-de-pantalla-2024-02-14-a-las-11.10.49-a.-m.png] | poor-lowres
+- mascot-bloki-face.png | 300x373 | Bloki mascot cartoon face in helmet [Bloki-Darker.png] | poor-lowres (300px)
+- mascot-bloki-thumbs-up.png | 1080x1080 | Bloki mascot thumbs-up sticker [ThumbUp-Sticker.png] | usable (graphic)
+- meeting-point-north-pier-graphic.png | 945x1181 | infographic: North Pier tourist kiosk + van [Meeting-Point-BLA-Transportation-van-North-Pier-Z.png] | usable (graphic)
+- meeting-point-south-pier-graphic.png | 945x1181 | infographic: South Pier ATM area + van [Meeting-Point-BLA-Transportation-van-South-Pier-Z.png] | usable (graphic)
+- owners-andrew-donna-by-sign.jpg | 1080x1080 | Andrew & Donna next to Bonaire Landsailing Adventures roadside sign [andrew-and-donna-by-the-sign-scaled-1.jpg] | usable
+- owners-andrew-donna-selfie-track.jpg | 1086x1066 | Andrew & Donna smiling selfie at the track, karts behind [1775574512029.jpeg] | usable
+- parent-child-shadow-kart-lime-sail.png | 1400x895 | parent with child in shadow kart, lime sail [Level_3_Image_Lesson_5_5.png] | usable
+- partner-golf-cart-beach.png | 1080x1080 | golf cart on beach, turquoise sea (rental partner) [2.png] | usable
+- partner-rental-pickup-beach-2.png | 1080x1080 | white pickup on beach by sea (rental partner) [3.png] | usable
+- partner-rental-pickup-beach.png | 1080x1080 | white pickup truck on beach, two women, turquoise sea (car-rental partner ad) [1.png] | usable
+- partner-scooter-sea.png | 1080x1080 | black scooter on rocks above turquoise sea (rental partner) [4.png] | usable
+- press-christine-lozada-portrait.jpg | 1920x1920 | portrait of travel blogger Christine Lozada (media article) [ChristineLozadaSquare-1.jpg] | good (off-topic)
+- press-drift-magazine-cover.png | 488x596 | DRIFT magazine cover screenshot [Screen-Shot-2022-02-11-at-6.07.18-PM.png] | poor-lowres
+- press-explore-florida-cover.png | 519x676 | Explore Florida & the Caribbean magazine cover [Screen-Shot-2022-10-30-at-7.35.18-AM.png] | poor-lowres
+- press-kralendijk-aerial-screenshot.png | 359x445 | aerial of Kralendijk waterfront (press screenshot) [Screen-Shot-2022-08-02-at-10.17.29-AM.png] | poor-lowres
+- press-triptalk-covers.jpg | 800x393 | three TripTalk magazine covers [triptalk-magazine-covers.jpg] | poor-lowres
+- product-blokart-chassis.png | 1465x679 | blokart chassis product shot, white bg [blokart-new.png] | usable
+- product-blokart-red-sail.jpg | 799x800 | blokart with red sail, white bg product shot [store_kart-f09cef9ba590beb1408dc37c8d3459e8fb75c58f1d35257524fe13c6233c89c1.jpg] | usable
+- promo-combo-catamaran-landsailing-flyer.jpg | 1080x1400 | Wind & Waves combo promo flyer (catamaran + blokart collage, Bloki mascot, text) [1-1.jpg] | usable (graphic)
+- promo-combo-caving-landsailing-flyer.jpg | 1080x1400 | Caving & Landsailing combo promo flyer (cave + blokart collage, phone no.) [2-1.jpg] | usable (graphic)
+- rider-lime-sail-rocky-coast-blue-sky.jpg | 2000x1500 | rider in lime-sail blokart racing past white rocky coast, deep blue sky [Bonaire-Landsailing-Adventures-00001.jpeg] | good
+- rider-lime-sail-yellow-jacket-closeup.jpg | 1200x1200 | smiling rider in yellow jacket, lime sail, low angle on track [20241016_145403-2d.jpg] | usable
+- rider-orange-sail-dry-grass.jpg | 1200x800 | rider in blokart, orange sail, other lime/blue sails behind, dry grass [20240424_124613-1b.jpg] | usable
+- rider-red-sail-fleet-behind.jpg | 1800x1350 | rider in kart #1 red sail, row of colourful parked sails behind, blue sky [BLA-march07-2026.jpg] | good
+- rider-red-sail-sea-blue-sky.jpg | 1600x1188 | rider in red-sail blokart on tarmac track, sea + clouds [bonaire-landsailing-blokart-experience.jpg] | good
+- rider-woman-blue-sail-orange-dirt.jpg | 800x800 | woman riding blokart with blue sail on orange dirt, green scrub [BLA_featured_image_Feb_2025.jpg] | usable
+- shadow-kart-adult-child-blue-sail.jpg | 1728x1296 | adult + young child in shadow (double) kart, blue sail, both grinning [54398056_2387376764816011_6150243303578140672_o.jpg] | usable (soft)
+- shop-bloki-pops.jpg | 1067x1600 | Bloki Pops ice-pop product graphic [bloki-pops.jpeg] | usable (graphic)
+- shop-merch-models-1.jpg | 1080x1200 | models in branded t-shirt + hoodie [men-women-spreadoshop-products-02.jpg] | usable
+- shop-merch-models-2.jpg | 1080x1200 | models in branded t-shirt + hoodie [men-women-spreadoshop-products.jpg] | usable
+- shop-promo-text-card.jpg | 1080x1200 | text card "Check out all the cool products available in our new online shop" [Check-out-all-cool-products.jpg] | usable (graphic)
+- shop-tshirt-blue-model.jpg | 963x1600 | woman in blue Bonaire t-shirt, kart behind [bonaire-landsailing-tshirt.jpeg] | usable
+- shop-tshirt-grey-mockup.png | 1080x1080 | grey t-shirt mockup with kart photo print [bonaire_landsailing_gray_tshirt.png] | usable
+- shop-turkish-towel-model.jpg | 903x1600 | woman wrapped in purple branded Turkish towel at track [Turkish-towel-naomi-01.jpeg] | usable
+- shop-water-bottle-blue.jpg | 913x2974 | blue branded glass water bottle with QR code [blue-on-the-side.jpg] | usable
+- shop-water-bottles-three.png | 927x609 | three branded water bottles red/green/blue, helmet [redgreenblue.png] | usable
+- team-andrew-awarding-shaquil.jpg | 923x2048 | Andrew presenting award to Shaquil, both in neon shirts [Andrew-awarding-Shaquil-SOTI-2023.jpg] | usable
+- team-andrew-worlds-2012.jpg | 606x417 | Andrew with his #58 NZL blokart, Worlds 2012 [andrew-worlds-2012-small.jpg] | poor-lowres
+- team-donna-hudgeon.jpg | 1010x514 | Donna (owner) in blue polo beside lime blokart sail [1-Donna-Hudgeon.jpeg] | usable
+- team-lennart-travel-harbour.jpg | 2171x2171 | Lennart arms wide above a harbour city (travel) [WhatsApp-Image-2023-11-20-at-4.13.16-PM.jpeg] | usable
+- team-richmend-anthony.jpg | 1654x1732 | Richmend Anthony portrait smiling, cave rock background [RichmendAnthony.jpg] | good
+- team-safety-workshop-group.jpg | 1080x540 | staff group with first-aid kit outside office [Safety-Workshop.jpg] | usable
+- team-staff-in-pickup.jpg | 1152x1152 | staff member grinning in white pickup, peace sign [WhatsApp-Image-2023-11-20-at-4.13.58-PM.jpeg] | usable
+- team-tim-martinez.jpg | 1080x1080 | Tim Martinez in neon shirt, sun buff and cap, at track [Tim-Martinez.jpg] | usable
+- track-aerial-drone.jpg | 1500x835 | aerial drone view of the landsailing track and surrounding kunuku landscape [BLA-Track-001.jpg] | usable
+- transport-van-branded.jpg | 1400x1050 | branded Bonaire Landsailing transport van at track, agave [BlokiMobile-001.jpg] | good
+- two-karts-blue-green-sails-sea.jpg | 960x960 | two blokarts blue + green sails on track, sea and rocks behind [35517500_2187647891455567_6545571261941022720_o.jpg] | usable
+- two-karts-white-sails-portrait.png | 900x1200 | two karts white/blue sails, portrait crop, sea [bonaire_landsailing_adventures_web_0001.png] | usable
+- two-riders-blue-lime-sails-closeup.jpg | 4000x3000 | two riders close, lime + blue blokart 3.0 sails, helmets, sharp [IMG_20260104_132640.jpg] | good
+- two-riders-red-lime-sails-track.jpg | 1800x1350 | two smiling riders side by side, red + lime sails, sea/cliff behind [BLA-march07-2026-02.jpg] | good (slightly soft)
+- video-thumb-blokart-grin.jpg | 1920x1080 | "Get your Blokart grin on!" video thumbnail, rider blue sail + Bloki [Featured-Image-for-Video-02.jpg] | usable (graphic)
+
+## Video (YouTube IDs found)
+- Cx6XUbQZQLM — "Take a quick look at Bonaire Landsailing Adventures!" (homepage embed)
+- z5xARSxHi30 — Safety briefing (meeting-point page)
+- mkgdzvK-HSA — "Apparent Wind Explained - Blokart" (Landsailing Inspiration)
+- 6SKY_1RZyJI — South Pier walking-route video (meeting-point page)
+- OapirGsWXIA — 2022 Blokart Worlds interview with wheelchair competitors (FAQ link)
+- Channel: https://www.youtube.com/@BonaireLandsailingAdventures
