@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 450" role="img" aria-label="Bonaire Landsailing Adventures">
+  <!-- Vector redraw of the three-sail mark (mockup). Confirm against the client's original artwork. -->
+  <g fill="#212121">
+    <path d="M14 312 178 277 190 289 32 322Z"/>
+    <path d="M86 357 296 307 308 322 112 368Z"/>
+    <path d="M168 432 472 365 484 384 202 447Z"/>
+  </g>
+  <g fill="#283694">
+    <path d="M126 74C160 138 182 210 188 278L111 250 113 88Z"/>
+    <path d="M234 48C276 124 298 216 304 304L216 276 219 64Z"/>
+    <path d="M373 12C430 112 472 236 484 366L343 322 348 34Z"/>
+  </g>
+  <g stroke="#fff" stroke-width="5" stroke-linejoin="round" paint-order="stroke">
+    <path fill="#8DC141" d="M121 92C140 128 152 182 156 251L112 245 113 104C114 98 117 94 121 92Z"/>
+    <path fill="#F39324" d="M228 68C252 116 266 190 270 279L217 271 219 84C220 76 223 71 228 68Z"/>
+    <path fill="#C83630" d="M362 38C394 104 414 200 420 328L344 316 348 64C349 50 354 42 362 38Z"/>
+  </g>
+</svg>
